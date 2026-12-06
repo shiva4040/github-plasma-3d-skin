@@ -34,11 +34,23 @@
 
 ## Screenshots
 
+### Retro Pop Zine — Profile Overview & Top Bar
+![Retro Pop Zine Overview](./docs/retro-pop-overview.jpg)
+
 ### Retro Pop Zine — Repositories Bento Grid
-![Retro Pop Zine Repositories](./docs/preview-retro-pop-repos.png)
+![Retro Pop Zine Repositories](./docs/retro-pop-repositories.jpg)
 
 ### Retro Pop Zine — Popular Cards & Contribution Heatmap
-![Retro Pop Zine Contribution Heatmap](./docs/preview-retro-pop-overview.png)
+![Retro Pop Zine Contribution Heatmap](./docs/retro-pop-contributions.jpg)
+
+### Plasma 3D (Default) — Overview, 3D Hypercube & Snowfall
+![Plasma 3D Overview](./docs/plasma-3d-overview.jpg)
+
+### Retro CRT Matrix — Overview & Theme Studio (`ED. 2.5`)
+![Retro CRT Matrix & Theme Studio](./docs/retro-crt-theme-studio.jpg)
+
+### Obsidian Linear — Repositories Bento Grid & Snowfall
+![Obsidian Linear Repositories](./docs/obsidian-linear-repositories.jpg)
 
 ---
 
@@ -113,8 +125,12 @@ github-plasma-3d-skin/
 ├── skin.css                      # Base tokens, 10 theme archetypes, Portal/Overlay fixes & Theme Studio UI
 ├── skin.js                       # Color-mode sync, SVG banner injector, 3D/Snow canvas engines & Studio DOM
 ├── docs/
-│   ├── preview-retro-pop-repos.png
-│   └── preview-retro-pop-overview.png
+│   ├── retro-pop-overview.jpg
+│   ├── retro-pop-repositories.jpg
+│   ├── retro-pop-contributions.jpg
+│   ├── plasma-3d-overview.jpg
+│   ├── retro-crt-theme-studio.jpg
+│   └── obsidian-linear-repositories.jpg
 └── README.md
 ```
 
